@@ -1,0 +1,15 @@
+# Entorno virtual (NO se sube nunca)
+venv/
+.env/
+.venv/
+env/
+
+# Secrets de Streamlit (NO se sube nunca)
+.streamlit/secrets.toml
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales
+*.log
